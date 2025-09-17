@@ -1,0 +1,2 @@
+# aashi.js
+javascript series
